@@ -1,0 +1,13 @@
+/* TEAM */
+    Developer: Multitecno Iguazú
+    Contact: info@multitecnoiguazu.com
+    From: Puerto Iguazú, Misiones, Argentina
+
+/* SITE */
+    Last update: 2024/12/19
+    Language: Spanish
+    Doctype: HTML5
+    IDE: Visual Studio Code
+    Standards: HTML5, CSS3, JavaScript ES6+
+    Components: React, Vite
+    Software: Node.js, npm 

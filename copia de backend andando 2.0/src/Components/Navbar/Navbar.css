@@ -1,0 +1,463 @@
+.mt-navbar {
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.95));
+    padding: .4rem 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    border-radius: 0 0 20px 20px;
+    transition: all 0.3s ease;
+}
+
+.mt-navbar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(to right, 
+        transparent,
+        rgba(0, 123, 255, 0.1),
+        rgba(0, 188, 212, 0.1),
+        transparent
+    );
+}
+
+.mt-navbar::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(to right, 
+        transparent,
+        rgba(0, 123, 255, 0.1),
+        rgba(0, 188, 212, 0.1),
+        transparent
+    );
+}
+
+.mt-navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.mt-navbar-logo {
+    height: 70px;
+    width: auto;
+    transition: transform 0.3s ease;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.mt-navbar-logo:hover {
+    transform: scale(1.05);
+}
+
+.mt-navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.mt-nav-link {
+    color: #2c3e50;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem;
+    border-radius: 50px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.mt-nav-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        45deg,
+        rgba(0, 0, 0, 0.1),
+        rgba(0, 0, 0, 0.05),
+        rgba(0, 0, 0, 0.1)
+    );
+    z-index: -1;
+    transition: 0.5s;
+    transform: scaleX(0);
+    transform-origin: right;
+}
+
+.mt-nav-link::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(
+        circle,
+        rgba(0, 0, 0, 0.1) 0%,
+        transparent 70%
+    );
+    opacity: 0;
+    transition: 0.5s;
+    z-index: -1;
+}
+
+.mt-nav-link:hover {
+    color: #1a1a1a;
+    transform: translateY(-2px) scale(1.02);
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.mt-nav-link:hover::before {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.mt-nav-link:hover::after {
+    opacity: 1;
+    animation: rotate 4s linear infinite;
+}
+
+.mt-btn-login {
+    background: linear-gradient(45deg, #1a1a1a, #2d2d2d);
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3),
+                inset 0 1px 1px rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.mt-btn-login::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.2),
+        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255, 0.2)
+    );
+    z-index: -1;
+    transition: 0.5s;
+    transform: scaleX(0);
+    transform-origin: right;
+}
+
+.mt-btn-login:hover {
+    background: linear-gradient(45deg, #2d2d2d, #1a1a1a);
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4),
+                inset 0 1px 1px rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.2);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.mt-btn-login:hover::before {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.mt-btn-login:hover::after {
+    opacity: 1;
+    animation: rotate 4s linear infinite;
+}
+
+.mt-btn-logout {
+    background: linear-gradient(45deg, #dc3545, #c82333);
+    color: white;
+    border: none;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    text-align: center;
+    width: 100%;
+    margin-top: 1rem;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(220, 53, 69, 0.2);
+}
+
+.mt-btn-logout:hover {
+    background: linear-gradient(45deg, #c82333, #dc3545);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Estilos para el menú de administración */
+.mt-admin-menu-container {
+    position: relative;
+}
+
+.mt-admin-button {
+    background: linear-gradient(45deg, #1a1a1a, #2d2d2d);
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    padding: 0.7rem 1.5rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3),
+                inset 0 1px 1px rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.mt-admin-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.2),
+        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255, 0.2)
+    );
+    z-index: -1;
+    transition: 0.5s;
+    transform: scaleX(0);
+    transform-origin: right;
+}
+
+.mt-admin-button::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.1) 0%,
+        transparent 70%
+    );
+    opacity: 0;
+    transition: 0.5s;
+    z-index: -1;
+}
+
+.mt-admin-button:hover {
+    background: linear-gradient(45deg, #2d2d2d, #1a1a1a);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4),
+                inset 0 1px 1px rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.2);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.mt-admin-button:hover::before {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.mt-admin-button:hover::after {
+    opacity: 1;
+    animation: rotate 4s linear infinite;
+}
+
+.mt-admin-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: rgba(255, 255, 255, 0.98);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 0.5rem;
+    min-width: 200px;
+    max-width: 250px;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.mt-admin-dropdown.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: all;
+}
+
+.mt-admin-section {
+    padding: 0.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.mt-admin-section:last-child {
+    border-bottom: none;
+}
+
+.mt-admin-section h3 {
+    color: #2c3e50;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+    padding: 0 0.5rem;
+}
+
+.mt-admin-link {
+    display: block;
+    padding: 0.6rem 0.8rem;
+    color: #2c3e50;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mt-admin-link:hover {
+    background: rgba(0, 0, 0, 0.05);
+    transform: translateX(2px);
+}
+
+.mt-admin-link-logout {
+    display: block;
+    padding: 0.6rem 0.8rem;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    background: linear-gradient(45deg, #dc3545, #c82333);
+    margin-top: 0.5rem;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mt-admin-link-logout:hover {
+    background: linear-gradient(45deg, #c82333, #dc3545);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.2);
+}
+
+@media (max-width: 768px) {
+    .mt-navbar {
+        padding: 1rem;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .mt-navbar-menu {
+        flex-direction: column;
+        gap: 1rem;
+        width: 100%;
+    }
+
+    .mt-nav-link, .mt-btn-login, .mt-btn-logout, .mt-admin-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .mt-admin-dropdown {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        margin-top: 1rem;
+        animation: none;
+        transform: none;
+    }
+
+    .mt-admin-link:hover {
+        transform: none;
+    }
+}
+
+.container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.content {
+    margin-top: 2rem;
+}
+
+.tabs {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.tabs button {
+    padding: 0.5rem 1rem;
+    border: 1px solid #ddd;
+    background: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.tabs button:hover {
+    background-color: #f5f5f5;
+}
+
+.tabs button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.tab-content {
+    background: white;
+    padding: 1rem;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+} 

@@ -1,0 +1,397 @@
+.tarjeta-mtiguazu-card-link {
+    text-decoration: none !important;
+    color: inherit;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100vw;
+}
+
+.tarjeta-mtiguazu-card {
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(10,23,78,0.08);
+    transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    border: 1px solid #e6eaf0;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    position: relative;
+    border-radius: 16px;
+    max-width: 100vw;
+}
+
+.tarjeta-mtiguazu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(10,23,78,0.15);
+    border-color: #c5d1e0;
+}
+
+.tarjeta-mtiguazu-imagen {
+    width: 100%;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f8f9fa 60%, #e9ecef 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    max-width: 100vw;
+}
+
+.tarjeta-mtiguazu-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    padding: 0.3rem;
+    max-width: 100vw;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-mtiguazu-card:hover .tarjeta-mtiguazu-imagen img {
+    transform: scale(1.05);
+}
+
+.tarjeta-mtiguazu-placeholder-imagen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.tarjeta-mtiguazu-info {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
+    background: #fff;
+}
+
+.tarjeta-mtiguazu-info h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #181818;
+    font-weight: 700;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    letter-spacing: -0.01em;
+}
+
+.tarjeta-mtiguazu-categoria {
+    color: #007bff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tarjeta-mtiguazu-precios {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin: 0.2rem 0;
+}
+
+.tarjeta-mtiguazu-precio-ref {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #181c3a;
+    background: #f8f9fa;
+    padding: 0.3rem 0.6rem;
+    border-radius: 8px;
+    display: inline-block;
+    align-self: flex-start;
+}
+
+.tarjeta-mtiguazu-precio-x5,
+.tarjeta-mtiguazu-precio-x10,
+.tarjeta-mtiguazu-precio-x20,
+.tarjeta-mtiguazu-precio-x30 {
+    font-size: 0.85rem;
+    padding: 0.2rem 0.4rem;
+    border-radius: 6px;
+    border: 1px solid #e6eaf0;
+    font-weight: 500;
+}
+
+.tarjeta-mtiguazu-precio-x5 {
+    color: #0056b3;
+    background: #f0f7ff;
+}
+
+.tarjeta-mtiguazu-precio-x10 {
+    color: #8a1a1a;
+    background: #fff0f0;
+}
+
+.tarjeta-mtiguazu-precio-x20 {
+    color: #0d6e0d;
+    background: #f0fff0;
+}
+
+.tarjeta-mtiguazu-precio-x30 {
+    color: #7a0d7a;
+    background: #faf0ff;
+}
+
+.tarjeta-mtiguazu-talles {
+    font-size: 0.9rem;
+    color: #666;
+    background: rgba(0, 0, 0, 0.05);
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.tarjeta-mtiguazu-descripcion {
+    color: #4a4a4a;
+    font-size: 0.85rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.tarjeta-mtiguazu-btn-comprar {
+    width: 100%;
+    padding: 0.7rem;
+    background: linear-gradient(90deg, #007bff 60%, #0056b3 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    margin-top: auto;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.tarjeta-mtiguazu-btn-comprar:hover:not(:disabled) {
+    background: linear-gradient(90deg, #0056b3 60%, #007bff 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,123,255,0.2);
+}
+
+.tarjeta-mtiguazu-btn-comprar:disabled {
+    background: #e9ecef;
+    color: #6c757d;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.tarjeta-mtiguazu-badge-agotado {
+    position: absolute;
+    top: 10px;
+    left: -15px;
+    background: #dc3545;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 3px 16px;
+    border-radius: 12px;
+    transform: rotate(-18deg);
+    z-index: 3;
+    box-shadow: 0 2px 8px rgba(220,53,69,0.2);
+}
+
+.tarjeta-mtiguazu-card.tarjeta-mtiguazu-agotado {
+    opacity: 0.85;
+    filter: grayscale(0.2);
+}
+
+@media (max-width: 700px) {
+    .tarjeta-mtiguazu-card {
+        border-radius: 12px;
+    }
+
+    .tarjeta-mtiguazu-imagen {
+        aspect-ratio: 1/1;
+    }
+
+    .tarjeta-mtiguazu-info {
+        padding: 0.7rem;
+        gap: 0.3rem;
+    }
+
+    .tarjeta-mtiguazu-info h3 {
+        font-size: 0.9rem;
+        line-height: 1.2;
+    }
+
+    .tarjeta-mtiguazu-precio-ref {
+        font-size: 0.95rem;
+        padding: 0.2rem 0.4rem;
+    }
+
+    .tarjeta-mtiguazu-precio-x5,
+    .tarjeta-mtiguazu-precio-x10 {
+        font-size: 0.75rem;
+        padding: 0.12rem 0.3rem;
+    }
+
+    .tarjeta-mtiguazu-descripcion {
+        font-size: 0.75rem;
+        -webkit-line-clamp: 2;
+    }
+
+    .tarjeta-mtiguazu-btn-comprar {
+        padding: 0.5rem;
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .tarjeta-mtiguazu-card {
+        border-radius: 10px;
+    }
+
+    .tarjeta-mtiguazu-imagen {
+        aspect-ratio: 1/1;
+    }
+
+    .tarjeta-mtiguazu-info {
+        padding: 0.6rem;
+        gap: 0.25rem;
+    }
+
+    .tarjeta-mtiguazu-info h3 {
+        font-size: 0.85rem;
+        line-height: 1.2;
+    }
+
+    .tarjeta-mtiguazu-precio-ref {
+        font-size: 0.9rem;
+        padding: 0.15rem 0.35rem;
+    }
+
+    .tarjeta-mtiguazu-precio-x5,
+    .tarjeta-mtiguazu-precio-x10 {
+        font-size: 0.7rem;
+        padding: 0.1rem 0.25rem;
+    }
+
+    .tarjeta-mtiguazu-descripcion {
+        font-size: 0.7rem;
+        -webkit-line-clamp: 2;
+    }
+
+    .tarjeta-mtiguazu-btn-comprar {
+        padding: 0.45rem;
+        font-size: 0.75rem;
+    }
+
+    .tarjeta-mtiguazu-badge-agotado {
+        font-size: 0.65rem;
+        padding: 2px 12px;
+    }
+}
+
+.tarjeta-mtiguazu-info.rediseño {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.tarjeta-mtiguazu-nombre-ref {
+    font-size: 0.95rem;
+    color: #6c6c6c;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0;
+    letter-spacing: 0.01em;
+    line-height: 1.2;
+    min-height: 2.4em;
+    max-height: 2.4em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    width: 100%;
+}
+
+.tarjeta-mtiguazu-transfer {
+    font-size: 1.08rem;
+    color: #0a1a4e;
+    font-weight: 700;
+    margin-bottom: 0.1rem;
+}
+
+.tarjeta-mtiguazu-cuotas {
+    font-size: 0.98rem;
+    color: #e60073;
+    font-weight: 500;
+    margin-bottom: 0.2rem;
+}
+
+.tarjeta-mtiguazu-btn-comprar-ref {
+    width: 100%;
+    padding: 0.7rem 0;
+    background: #181c3a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.18s, box-shadow 0.18s, transform 0.18s;
+    box-shadow: 0 2px 8px 0 rgba(10,23,78,0.07);
+    outline: none;
+    gap: 0.5rem;
+}
+
+.tarjeta-mtiguazu-btn-comprar-ref:hover:not(:disabled) {
+    background: #0a1a4e;
+    box-shadow: 0 4px 16px 0 rgba(10,23,78,0.13);
+    transform: translateY(-2px) scale(1.03);
+}
+
+.tarjeta-mtiguazu-btn-comprar-ref:disabled {
+    background: #ccc;
+    color: #888;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.tarjeta-mtiguazu-descripcion-ref {
+    color: #222;
+    font-size: 0.85rem;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 2.2em;
+    max-height: 2.2em;
+    white-space: normal;
+    word-break: break-word;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    width: 100%;
+} 

@@ -1,0 +1,133 @@
+/* Solo layout general del catálogo y grid de productos */
+.catalogo-mtiguazu-root {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 160px;
+    padding: 0;
+    box-sizing: border-box;
+    background: linear-gradient(to bottom, #f8f9fa, #ffffff);
+    min-height: calc(100vh - 160px);
+}
+
+.catalogo-mtiguazu-layout {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+    width: 100%;
+    max-width: 1800px;
+    padding: 2rem 8rem;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.catalogo-mtiguazu-productos {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 100%;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.catalogo-mtiguazu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+    align-items: stretch;
+    width: 100%;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1600px) {
+    .catalogo-mtiguazu-layout {
+        padding: 2rem 4rem;
+    }
+    .catalogo-mtiguazu-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1200px) {
+    .catalogo-mtiguazu-layout {
+        padding: 2rem;
+    }
+    .catalogo-mtiguazu-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .catalogo-mtiguazu-root {
+        margin-top: 120px;
+    }
+    .catalogo-mtiguazu-layout {
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+    .catalogo-mtiguazu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 700px) {
+    .catalogo-mtiguazu-root {
+        margin-top: 80px;
+    }
+    .catalogo-mtiguazu-layout {
+        flex-direction: column;
+        padding: 1rem;
+        gap: 1rem;
+    }
+    .catalogo-mtiguazu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .catalogo-mtiguazu-root {
+        margin-top: 60px;
+    }
+    .catalogo-mtiguazu-layout {
+        padding: 0.8rem;
+    }
+    .catalogo-mtiguazu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.6rem;
+    }
+}
+
+@media (max-width: 370px) {
+    .catalogo-mtiguazu-grid {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+}
+
+.catalogo-mtiguazu-wrapper {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.catalogo-mtiguazu-error {
+    color: #dc3545;
+    font-weight: 600;
+    margin: 1rem;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+} 

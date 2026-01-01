@@ -1,0 +1,23 @@
+.mt-logo-container {
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.mt-logo {
+    height: 110px;
+    width: auto;
+    transition: transform 0.3s ease;
+    object-fit: contain;
+    border-radius: 10%;
+}
+
+.mt-logo:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .mt-logo {
+        height: 80px;
+    }
+} 

@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.multitecnoiguazu.com/sitemap.xml
+
+# Crawl-delay para ser respetuoso con el servidor
+Crawl-delay: 1
+
+# Permitir acceso a recursos importantes
+Allow: /logo.jpeg
+Allow: /logorectangular.jpg
+Allow: /mediospago/
+
+# Bloquear archivos innecesarios
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*.xml$
+Disallow: /node_modules/
+Disallow: /src/
+
+# Optimización para Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# Optimización para Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1 

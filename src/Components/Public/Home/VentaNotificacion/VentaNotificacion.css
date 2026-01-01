@@ -1,0 +1,91 @@
+.venta-notificacion {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 999;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.notificacion-contenido {
+  display: flex;
+  align-items: center;
+  min-width: 320px;
+  max-width: 400px;
+  padding: 0.8rem 1.2rem 0.8rem 0.8rem;
+  animation: venta-fadein 0.7s;
+  font-family: inherit;
+}
+
+.notificacion-icono {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #f8f8f8;
+  margin-right: 1rem;
+  border: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition: transform 0.2s ease;
+}
+
+.notificacion-contenido:hover .notificacion-icono {
+  transform: scale(1.05);
+}
+
+.notificacion-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.notificacion-texto strong:first-child {
+  color: #2046a5;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 2px;
+}
+
+.notificacion-texto strong:last-child {
+  color: #333;
+  font-size: 1rem;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+@keyframes venta-fadein {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .venta-notificacion {
+    left: 12px;
+    bottom: 12px;
+    min-width: 280px;
+    max-width: 90vw;
+  }
+  
+  .notificacion-contenido {
+    padding: 0.6rem 1rem 0.6rem 0.6rem;
+  }
+  
+  .notificacion-icono {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  
+  .notificacion-texto strong:first-child {
+    font-size: 1rem;
+  }
+  
+  .notificacion-texto strong:last-child {
+    font-size: 0.9rem;
+  }
+} 

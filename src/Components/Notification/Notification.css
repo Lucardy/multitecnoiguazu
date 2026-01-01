@@ -1,0 +1,28 @@
+.notif-container {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 10000;
+}
+
+.notif {
+    min-width: 240px;
+    max-width: 360px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    color: #0b1320;
+    font-weight: 600;
+    border: 1px solid rgba(0,0,0,0.06);
+    cursor: pointer;
+    user-select: none;
+}
+
+.notif-success { background: #eaf7ef; border-color: #cfe9d7; color: #155724; }
+.notif-error { background: #fdecea; border-color: #f5c2c0; color: #842029; }
+.notif-info { background: #e7f1ff; border-color: #c7dcff; color: #084298; }
+
+

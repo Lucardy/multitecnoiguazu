@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<!DOCTYPE cross-domain-policy SYSTEM "http://www.adobe.com/xml/dtds/cross-domain-policy.dtd">
+<cross-domain-policy>
+    <allow-access-from domain="*.multitecnoiguazu.com" />
+    <allow-access-from domain="*.google.com" />
+    <allow-access-from domain="*.facebook.com" />
+    <allow-access-from domain="*.instagram.com" />
+    <allow-access-from domain="*.whatsapp.com" />
+    <site-control permitted-cross-domain-policies="by-content-type" />
+</cross-domain-policy> 

@@ -1,0 +1,214 @@
+.checkout-form {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
+}
+
+.checkout-form h3 {
+    color: #2c3e50;
+    margin-bottom: 2rem;
+    font-size: 1.4rem;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.form-group {
+    margin-bottom: 1.8rem;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.7rem;
+    color: #2c3e50;
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.2px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #f8f9fa;
+    color: #2c3e50;
+}
+
+.form-group input[type="text"]:hover,
+.form-group input[type="tel"]:hover,
+.form-group textarea:hover {
+    border-color: #bdc3c7;
+    background-color: #fff;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="tel"]:focus,
+.form-group textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.15);
+    background-color: #fff;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+}
+
+.shipping-methods,
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: #f8f9fa;
+    padding: 1.2rem;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+.shipping-method,
+.payment-method {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    cursor: pointer;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    background: #fff;
+    border: 1px solid #eee;
+}
+
+.shipping-method:hover,
+.payment-method:hover {
+    background-color: #f0f7ff;
+    border-color: #3498db;
+    transform: translateY(-1px);
+}
+
+.shipping-method input,
+.payment-method input {
+    margin: 0;
+    width: 18px;
+    height: 18px;
+    accent-color: #3498db;
+}
+
+.button-group {
+    display: flex;
+    gap: 1.2rem;
+    margin-top: 2.5rem;
+}
+
+.whatsapp-button,
+.copy-button {
+    flex: 1;
+    padding: 1.2rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.whatsapp-button {
+    background: #25D366;
+    color: white;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.2);
+}
+
+.whatsapp-button:hover {
+    background: #128C7E;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.3);
+}
+
+.copy-button {
+    background: #34495e;
+    color: white;
+    box-shadow: 0 4px 15px rgba(52, 73, 94, 0.2);
+}
+
+.copy-button:hover {
+    background: #2c3e50;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(52, 73, 94, 0.3);
+}
+
+.whatsapp-button:active,
+.copy-button:active {
+    transform: translateY(0);
+}
+
+.whatsapp-button svg,
+.copy-button svg {
+    font-size: 1.3rem;
+}
+
+/* Estilos para campos requeridos */
+.form-group label::after {
+    content: ' *';
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.form-group label[for="aclaraciones"]::after {
+    content: '';
+}
+
+/* Estilos para el textarea */
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+    line-height: 1.5;
+}
+
+/* Animación de focus para los inputs */
+@keyframes focusAnimation {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="tel"]:focus,
+.form-group textarea:focus {
+    animation: focusAnimation 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .checkout-form {
+        padding: 1.5rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .whatsapp-button,
+    .copy-button {
+        padding: 1rem;
+        font-size: 1rem;
+    }
+} 

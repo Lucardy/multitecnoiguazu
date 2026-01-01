@@ -1,0 +1,727 @@
+.mt-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: #fff;
+    border-bottom: 1.5px solid #e6eaf0;
+    box-shadow: 0 2px 12px 0 rgba(10,23,78,0.04);
+    height: 90px; /* Altura fija para desktop */
+}
+
+.mt-header-top {
+    padding: 0.5rem 2.5rem;
+    height: 90px; /* Altura fija para desktop */
+    background: #fff;
+    position: relative;
+    z-index: 1001;
+}
+
+.mt-header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.2rem;
+    max-width: 1600px;
+    margin: 0 auto;
+    width: 100%;
+    height: 80px;
+}
+
+.mt-header-logo {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-width: 180px;
+    margin-right: 2.2rem;
+}
+
+.mt-header-logo img, .mt-logo {
+    max-height: 68px;
+    max-width: 180px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    box-shadow: none;
+    background: none;
+}
+
+.mt-header-buscador {
+    flex: 1 1 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 220px;
+    max-width: 700px;
+    margin: 0 2.5rem;
+}
+
+.mt-buscador {
+    width: 100%;
+    max-width: 600px;
+    min-width: 180px;
+    border-radius: 12px;
+    border: 1.5px solid #e6eaf0;
+    background: #fff;
+    padding: 0.9rem 1.2rem;
+    font-size: 1.08rem;
+    color: #222;
+    box-shadow: 0 2px 8px 0 rgba(10,23,78,0.07);
+    transition: border 0.18s, box-shadow 0.18s;
+    outline: none;
+}
+
+.mt-buscador::placeholder {
+    color: #b0b8c1;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+}
+
+.mt-buscador:focus {
+    border: 1.5px solid #007bff;
+    box-shadow: 0 4px 16px 0 rgba(0,123,255,0.10);
+}
+
+.mt-header-icons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    min-width: 120px;
+    justify-content: flex-end;
+    position: relative;
+    z-index: 1002;
+    margin-left: auto;
+}
+
+.mt-header-nav {
+    width: 100%;
+    background: transparent;
+    border-top: 1.5px solid #e6eaf0;
+    box-shadow: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0.2rem 0;
+    position: relative;
+    z-index: 1000;
+}
+
+.mt-mobile-menu-button {
+    display: none;
+    background: #fff;
+    border: 1.5px solid #e6eaf0;
+    border-radius: 8px;
+    color: #0a174e;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.8rem;
+    z-index: 1001;
+    box-shadow: 0 2px 8px 0 rgba(10,23,78,0.07);
+    transition: all 0.2s ease;
+}
+
+.mt-mobile-menu-button:hover {
+    background: #f7faff;
+    box-shadow: 0 4px 16px 0 rgba(10,23,78,0.13);
+}
+
+@media (max-width: 1200px) {
+    .mt-header-top {
+        padding: 0.5rem 1.2rem;
+    }
+    .mt-header-content {
+        gap: 1.2rem;
+    }
+    .mt-header-buscador {
+        margin: 0 1rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .mt-header-top {
+        padding: 0.5rem 1rem;
+    }
+    .mt-header-content {
+        gap: 0.7rem;
+    }
+    .mt-header-buscador {
+        margin: 0 0.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .mt-header {
+        height: 60px;
+    }
+    .mt-header-top {
+        padding: 0.5rem 1rem;
+        height: 60px;
+    }
+    .mt-header-content {
+        gap: 0.8rem;
+        height: 60px;
+    }
+    .mt-header-buscador {
+        display: none; /* Ocultamos el buscador en móvil */
+    }
+    .mt-header-logo {
+        min-width: 120px;
+        margin-right: 0.5rem;
+    }
+    .mt-header-logo img, .mt-logo {
+        max-height: 45px;
+        max-width: 160px;
+    }
+    .mt-header-icons {
+        gap: 1.5rem;
+    }
+    .mt-header-cart-link {
+        font-size: 1.4rem;
+    }
+    .mt-whatsapp-button {
+        width: 44px !important;
+        height: 44px !important;
+        min-width: 44px !important;
+        min-height: 44px !important;
+        max-width: 44px !important;
+        max-height: 44px !important;
+    }
+    .mt-btn-login {
+        width: 44px !important;
+        height: 44px !important;
+        min-width: 44px !important;
+        min-height: 44px !important;
+        max-width: 44px !important;
+        max-height: 44px !important;
+    }
+    .mt-mobile-menu-button {
+        width: 32px !important;
+        height: 32px !important;
+        min-width: 32px !important;
+        min-height: 32px !important;
+        max-width: 32px !important;
+        max-height: 32px !important;
+        padding: 0 !important;
+        font-size: 1.1rem !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .mt-mobile-menu-button svg {
+        width: 20px !important;
+        height: 20px !important;
+    }
+    .mt-header-nav {
+        display: block;
+        border-top: none;
+    }
+
+    .mt-navbar-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: white;
+        padding: 5rem 1.5rem 1.5rem;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        z-index: 1000;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .mt-navbar-menu.active {
+        transform: translateX(0);
+    }
+
+    /* Mejoramos los botones para móvil */
+    .mt-header-cart-link {
+        font-size: 1.4rem;
+        padding: 0.5rem;
+        margin-right: 1.2rem;
+    }
+
+    .mt-whatsapp-button {
+        padding: 0.5rem;
+    }
+
+    .mt-btn-login {
+        width: 44px;
+        height: 44px;
+    }
+    
+    .mt-btn-login svg {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    .mt-admin-dropdown {
+        position: fixed !important;
+        top: 60px !important;
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%) !important;
+        width: 98vw !important;
+        max-width: 98vw !important;
+        min-width: 0 !important;
+        margin: 0 auto !important;
+        background: #fff !important;
+        border-radius: 16px !important;
+        box-shadow: 0 4px 20px rgba(10,23,78,0.15) !important;
+        padding: 1rem 0.5rem !important;
+        z-index: 2000 !important;
+        overflow-x: hidden !important;
+    }
+
+    .mt-admin-section {
+        margin-bottom: 1rem;
+    }
+
+    .mt-admin-section h4 {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+        color: #0a174e;
+    }
+
+    .mt-admin-link {
+        padding: 0.8rem 1rem;
+        font-size: 1rem;
+        background: #f7faff;
+        margin: 0.3rem 0;
+        border-radius: 8px;
+    }
+
+    .mt-btn-logout {
+        margin-top: 1rem;
+        padding: 0.8rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .mt-header {
+        height: 55px;
+    }
+    .mt-header-top {
+        padding: 0.4rem 0.8rem;
+        height: 55px;
+    }
+    .mt-header-content {
+        height: 55px;
+        gap: 0.6rem;
+    }
+    .mt-header-logo {
+        min-width: 100px;
+    }
+    .mt-header-logo img, .mt-logo {
+        max-height: 40px;
+        max-width: 140px;
+    }
+    .mt-header-icons {
+        gap: 1.5rem;
+    }
+    .mt-mobile-menu-button {
+        padding: 0.6rem;
+        font-size: 1.3rem;
+        min-width: 40px;
+        min-height: 40px;
+    }
+    .mt-header-cart-link {
+        font-size: 1.3rem;
+        /* margin-right: -0.1rem; */
+    }
+    .mt-btn-login {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .mt-btn-login svg {
+        width: 1.3rem;
+        height: 1.3rem;
+    }
+
+    .mt-admin-dropdown {
+        top: 55px !important;
+        width: 99vw !important;
+        max-width: 99vw !important;
+        padding: 0.5rem 0.2rem !important;
+        border-radius: 12px !important;
+    }
+
+    .mt-admin-section h4 {
+        font-size: 1rem;
+    }
+
+    .mt-admin-link {
+        padding: 0.7rem 0.7rem;
+        font-size: 0.97rem;
+    }
+
+    .mt-btn-logout {
+        padding: 0.7rem;
+        font-size: 0.97rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .mt-admin-dropdown {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        padding: 0.2rem 0.05rem !important;
+        border-radius: 9px !important;
+    }
+    .mt-admin-link {
+        padding: 0.6rem 0.4rem;
+        font-size: 0.93rem;
+    }
+    .mt-btn-logout {
+        padding: 0.6rem;
+        font-size: 0.93rem;
+    }
+}
+
+.mt-header-cart-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: #181818;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.18s;
+}
+
+.mt-header-cart-link:hover {
+    color: #007bff;
+}
+
+.mt-header-cart-badge {
+    position: absolute;
+    top: -7px;
+    right: -10px;
+    background: #dc3545;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(220,53,69,0.15);
+    pointer-events: none;
+}
+
+.mt-navbar-login {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    position: relative;
+    z-index: 1002;
+}
+
+.mt-btn-login {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    min-height: 40px !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+    background: #fff;
+    border: 1.5px solid #e6eaf0;
+    border-radius: 50% !important;
+    box-shadow: 0 2px 8px 0 rgba(10,23,78,0.07);
+    cursor: pointer;
+    transition: box-shadow 0.18s, border 0.18s, background 0.18s;
+    padding: 0 !important;
+    outline: none;
+    position: relative;
+    z-index: 1002;
+    text-decoration: none;
+}
+
+.mt-btn-login:hover {
+    box-shadow: 0 4px 16px 0 rgba(10,23,78,0.13);
+    border: 1.5px solid #b3c0d1;
+    background: #f7faff;
+}
+
+.mt-btn-login svg {
+    color: #0a174e;
+    font-size: 1.35rem;
+    transition: color 0.18s;
+    width: 1.35rem;
+    height: 1.35rem;
+}
+
+@media (max-width: 768px) {
+    .mt-btn-login {
+        width: 44px;
+        height: 44px;
+    }
+    
+    .mt-btn-login svg {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .mt-btn-login {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .mt-btn-login svg {
+        width: 1.35rem;
+        height: 1.35rem;
+    }
+}
+
+.mt-admin-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(10,23,78,0.13);
+    padding: 1rem 0.7rem 0.7rem 0.7rem;
+    min-width: 220px;
+    max-width: 260px;
+    z-index: 1000;
+    border: 1.5px solid #e6eaf0;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: all;
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.mt-admin-section {
+    margin-bottom: 0.5rem;
+}
+
+.mt-admin-section h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #0a174e;
+    margin: 0 0 0.3rem 0.3rem;
+    letter-spacing: 0.5px;
+}
+
+.mt-admin-link {
+    display: block;
+    width: 100%;
+    padding: 0.7rem 1rem;
+    margin: 0.2rem 0;
+    background: #f7faff;
+    color: #0a174e;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: left;
+    text-decoration: none;
+    transition: background 0.18s, color 0.18s;
+    box-shadow: 0 1px 4px rgba(10,23,78,0.04);
+    cursor: pointer;
+}
+
+.mt-admin-link:hover {
+    background: #e6eaf0;
+    color: #007bff;
+}
+
+.mt-btn-logout {
+    background: linear-gradient(45deg, #dc3545, #c82333);
+    color: white;
+    border: none;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    text-align: center;
+    width: 100%;
+    margin-top: 0.5rem;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(220, 53, 69, 0.2);
+}
+
+.mt-btn-logout:hover {
+    background: linear-gradient(45deg, #c82333, #dc3545);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+/* Estilos para el buscador móvil */
+.mt-mobile-search-button {
+    display: none;
+    background: none;
+    border: none;
+    color: #0a174e;
+    font-size: 1.4rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    transition: color 0.2s;
+}
+
+.mt-mobile-search-button:hover {
+    color: #007bff;
+}
+
+.mt-mobile-search {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 1rem;
+    z-index: 1003;
+    box-shadow: 0 2px 12px rgba(10,23,78,0.1);
+    animation: slideDown 0.3s ease;
+}
+
+.mt-mobile-search .mt-buscador {
+    width: 100%;
+    margin-right: 2.5rem;
+}
+
+.mt-mobile-search-close {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #0a174e;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    transition: color 0.2s;
+}
+
+.mt-mobile-search-close:hover {
+    color: #007bff;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .mt-mobile-search-button {
+        display: block;
+    }
+
+    .mt-mobile-search {
+        display: block;
+    }
+
+    .mt-header {
+        height: auto;
+    }
+
+    .mt-header-top {
+        position: relative;
+    }
+}
+
+.mt-whatsapp-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    min-height: 40px !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+    background: #fff;
+    border: 1.5px solid #e6eaf0;
+    border-radius: 50% !important;
+    box-shadow: 0 2px 8px 0 rgba(10,23,78,0.07);
+    cursor: pointer;
+    transition: box-shadow 0.18s, border 0.18s, background 0.18s;
+    padding: 0 !important;
+    margin: 0 !important;
+    outline: none;
+    text-decoration: none;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.mt-whatsapp-button:hover {
+    box-shadow: 0 4px 16px 0 rgba(10,23,78,0.13);
+    border: 1.5px solid #b3c0d1;
+    background: #f7faff;
+}
+
+.mt-whatsapp-button svg {
+    width: 22px !important;
+    height: 22px !important;
+    min-width: 22px !important;
+    min-height: 22px !important;
+    max-width: 22px !important;
+    max-height: 22px !important;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+}
+
+.mt-whatsapp-button:hover svg {
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+    .mt-whatsapp-button {
+        width: 44px !important;
+        height: 44px !important;
+        min-width: 44px !important;
+        min-height: 44px !important;
+        max-width: 44px !important;
+        max-height: 44px !important;
+    }
+    
+    .mt-whatsapp-button svg {
+        width: 24px !important;
+        height: 24px !important;
+        min-width: 24px !important;
+        min-height: 24px !important;
+        max-width: 24px !important;
+        max-height: 24px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .mt-whatsapp-button {
+        width: 40px !important;
+        height: 40px !important;
+        min-width: 40px !important;
+        min-height: 40px !important;
+        max-width: 40px !important;
+        max-height: 40px !important;
+    }
+    
+    .mt-whatsapp-button svg {
+        width: 22px !important;
+        height: 22px !important;
+        min-width: 22px !important;
+        min-height: 22px !important;
+        max-width: 22px !important;
+        max-height: 22px !important;
+    }
+} 

@@ -1,0 +1,6 @@
+Contact: mailto:info@multitecnoiguazu.com
+Expires: 2025-12-31T23:59:59.000Z
+Preferred-Languages: es, en
+Canonical: https://www.multitecnoiguazu.com/.well-known/security.txt
+Policy: https://www.multitecnoiguazu.com/security-policy
+Hiring: https://www.multitecnoiguazu.com/careers 

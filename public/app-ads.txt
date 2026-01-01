@@ -1,0 +1,6 @@
+# Archivo app-ads.txt para Multitecno Iguazú
+# Este archivo está preparado para futuras integraciones de publicidad móvil
+# Por ahora está vacío ya que no se utiliza publicidad
+
+# Ejemplo de formato cuando se implemente publicidad móvil:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0 
